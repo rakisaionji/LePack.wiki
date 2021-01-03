@@ -32,7 +32,7 @@ Everything is obviously declared as follow.
   
     wchar[] stringArray  : 62 00 6F 00 6F 00 6B 00 63 00 61 00 72 00 64 00 ...
     
-  [ Data ] L = fileSize - offsetData
+  [ Data ] L = fileSize - offsetData - 0x4
   
     byte[] dataArray     : 3C 3F 78 6D 6C 20 76 65 72 73 69 6F 6E 3D 22 31 ...
     
@@ -41,3 +41,5 @@ Everything is obviously declared as follow.
     uint32 checksum      : FD C6 82 98 
     
 ```
+
+This is not really a good idea to pack things up because the data is not compressed and it takes a lot of system resources to build up the archive.

@@ -5,6 +5,7 @@ This is a sample of a VFS Pack archive.
 ```
 Signature   Reserved    NumEntries              OffsetString            OffsetData
 50 41 43 4B A3 37 96 9E 00 14 00 00 00 00 00 00 20 30 02 00 00 00 00 00 B2 27 04 00 00 00 00 00
+
                                                 NumChildren ChildStart
 Type        Flags       NameOffset  NameLength  DataSize    DataOffset
 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 01 00 00 00 00 00 00 00  \
@@ -28,5 +29,14 @@ Type        Flags       NameOffset  NameLength  DataSize    DataOffset
 01 00 00 00 00 00 00 00 99 00 00 00 0A 00 00 00 01 00 00 00 5E 03 00 00 00 00 00 00  \card\card100003
 01 00 00 00 00 00 00 00 A3 00 00 00 0A 00 00 00 01 00 00 00 5F 03 00 00 00 00 00 00  \card\card100004
 01 00 00 00 00 00 00 00 AD 00 00 00 0A 00 00 00 01 00 00 00 60 03 00 00 00 00 00 00  \card\card100005
+
+StringArray
+62 00 6F 00 6F 00 6B 00 63 00 61 00 72 00 64 00 63 00 68 00 61 00 72 00 61 00 67 00 61 00 63 00
+
+DataArray
+3C 3F 78 6D 6C 20 76 65 72 73 69 6F 6E 3D 22 31 2E 30 22 20 65 6E 63 6F 64 69 6E 67 3D 22 75 74
+
+Checksum
+FD C6 82 98  (Adler32)
 
 ```
